@@ -10,7 +10,7 @@ export default function Home() {
       <Navigation />
 
       <main className="max-w-6xl mx-auto px-5">
-        <div className="my-25 md:my-32 lg:my-50">
+        <div className="my-32 lg:my-50">
           <p className="text-white text-center text-4xl md:text-7xl font-bold mb-10">Your true identity from the community you truly belong to</p>
           <Form />
         </div>
