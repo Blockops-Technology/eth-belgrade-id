@@ -1,7 +1,6 @@
 "use client"
 
 import { useState } from "react";
-import { cursorTo } from "readline";
 
 const Form = () => {
   const [domain, setDomain] = useState("");
@@ -31,7 +30,8 @@ const Form = () => {
     }
 
     if (isAvailable === null) {
-      return "Not available";
+      setIsAvailable(false); // TODO: Remove this
+      return "Sorry, not available";
     }
 
     return isAvailable ? "Mint" : "Sorry, not available";
