@@ -3,6 +3,31 @@ import Navigation from "@/components/navigation";
 import Perks from "@/components/perks";
 import Form from "@/components/form";
 
+const title = "ETH Belgrade ID - Your true identity";
+const description = "ETH Belgrade ID is a community-driven identity powered by the ETH Belgrade. It is not just a proof of identity, but a powerful tool for the community that comes with a set of perks.";
+
+export const metadata = {
+  title,
+  description,
+  openGraph: {
+    title,
+    description,
+    url: "https://ethbelgrade.id",
+    type: "website",
+    images: [
+      {
+        url: "/eth-belgrade-id-og.jpg",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: ["/eth-belgrade-id-og.jpg"],
+  },
+};
+
 export default function Home() {
   return (
     <div className="font-[family-name:var(--font-geist-sans)] overflow-hidden">
