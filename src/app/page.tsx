@@ -16,7 +16,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "/eth-belgrade-id-og.jpg",
+        url: "https://ethbelgrade.id/eth-belgrade-id-og.jpg",
       },
     ],
   },
@@ -24,7 +24,7 @@ export const metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["/eth-belgrade-id-og.jpg"],
+    images: ["https://ethbelgrade.id/eth-belgrade-id-og.jpg"],
   },
 };
 
