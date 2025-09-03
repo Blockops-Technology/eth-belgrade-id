@@ -1,7 +1,8 @@
 const Footer = () => {
   return (
     <footer>
-      <div className="bg-[#EF065B] py-5 mb-10 rotate-[-1.5deg] w-[101%]">
+      {/* <div className="bg-[#EF065B] py-5 mb-10 rotate-[-1.5deg] w-[101%]"> */}
+      <div className="bg-[#EF065B] py-5 mb-10">
         <p className="font-bold text-black uppercase tracking-widest whitespace-nowrap text-center overflow-hidden">Join ETH Belgrade Family • Join ETH Belgrade Family • Join ETH Belgrade Family • Join ETH Belgrade Family • Join ETH Belgrade Family • Join ETH Belgrade Family • Join ETH Belgrade Family</p>
       </div>
       <div className="max-w-6xl mx-auto px-5 py-10 grid md:grid-cols-3 gap-25">
